@@ -1,0 +1,3 @@
+[2026-11-25 22:41:06] Файл: image1.jpg | Фильтр: GaussianBlur + AutoContrast | Статус: Успешно
+[2026-11-25 22:42:27] Файл: image2.png | Фильтр: GaussianBlur + AutoContrast | Статус: Ошибка доступа
+[2026-11-25 22:43:40] Файл: test.jpg | Фильтр: GaussianBlur + AutoContrast | Статус: Ошибка: файл не найден
